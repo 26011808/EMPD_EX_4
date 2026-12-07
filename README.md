@@ -14,7 +14,9 @@ REQUIREMENTS:
 PROCEDURE:
 
 1.Create a hexagonal prism using the polygon tool for the bolt head. Create a cylindrical shaft below the head using the cylinder tool. 
+
 2.Apply the thread feature to the cylindrical shaft using the helix/thread tool.
+
 3.Adjust the dimensions, align all parts, and apply a metallic finish.
 
 INPUT:
